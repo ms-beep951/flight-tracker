@@ -8431,8 +8431,8 @@
       "details": "No active Ryanair sales detected"
     },
     "indicators": {
-      "eurUsd": 1.0733,
-      "eurUsdStatus": "ok",
+      "eurUsd": null,
+      "eurUsdStatus": "failed",
       "jetFuelUsdPerGallon": null,
       "jetFuelEurPerTonne": null,
       "jetFuelStatus": "no_key",
